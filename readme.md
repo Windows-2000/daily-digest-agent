@@ -21,8 +21,9 @@ Optional: add a repository variable GEMINI_MODEL to change the model.
 ## Design decisions - The model returns story numbers; the code attaches links, so URLs are never invented. - Web text is HTML-escaped and treated as untrusted. - RSS backs up search. 
   
 ## Limitations 
-Summaries can be wrong. Scheduled runs can be delayed. 
-  
+- AI summaries can sometimes be inaccurate, or maybe completely wrong
+- Automated scheduled runs can be delayed.
+
 ## What I learned 
 
 .env variables contain sensitive data and an example file of a .env should be made as a template so the consumer can fill their own values in. `git status` checks for files which aren't mentioned in the .gitignore that aren't pushed into the repository and returns them. JSON is very versatile, as it is used to hold any variable of any data type, as well as holding many variables into one variable. 
