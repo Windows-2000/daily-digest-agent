@@ -18,7 +18,10 @@ GitHub Actions (cron) -> DuckDuckGo News / RSS -> Google AI Studio (Gemini) -> G
 EMAIL_ADDRESS, EMAIL_APP_PASSWORD, EMAIL_TO, GEMINI_API_KEY 
 Optional: add a repository variable GEMINI_MODEL to change the model. 
   
-## Design decisions - The model returns story numbers; the code attaches links, so URLs are never invented. - Web text is HTML-escaped and treated as untrusted. - RSS backs up search. 
+## Design decisions
+- The model returns story numbers; the code attaches links, so URLs are never invented.
+- Web text is HTML-escaped and treated as untrusted.
+- RSS backs up search. 
   
 ## Limitations 
 - AI summaries can sometimes be inaccurate, or maybe completely wrong
