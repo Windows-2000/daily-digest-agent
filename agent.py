@@ -84,7 +84,7 @@ def ask_llm(prompt):
     """Call Gemini and return its reply, requested as JSON."""
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
     reply = client.models.generate_content(
-        model=os.getenv("GEMINI_MODEL") or "gemini-3-flash-preview",
+        model=os.getenv("GEMINI_MODEL") or "gemini-3.5-flash",
         contents=prompt,
         config={"response_mime_type": "application/json"})
     return reply.text
